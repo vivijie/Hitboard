@@ -25,7 +25,7 @@ Hitboard Zero
 
 ![Hitboard Zero](./images/HitboardZero.png)
 
-Hitboard Air
+Hitboard Air（专利申请流程ing，暂时取消 Air 项目的开源/公开）
 
 像拼四驱车一样拼 Hitbox。基于3D打印技术实现，256mm宽度适配家用打印机。保留Zero的全尺寸按键布局，并提供更灵动的“拨片”加键。所有电路部分均为卡扣结构，可以方便的拆卸转移。
 
